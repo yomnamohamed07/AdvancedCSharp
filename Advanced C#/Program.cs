@@ -3,7 +3,8 @@ using System.Collections.ObjectModel;
 using System.Security.Cryptography.X509Certificates;
 using System.Xml.Serialization;
 
-namespace Advanced_C_
+namespace AdvancedCSharp
+
 {
 
     public delegate int calclate(string str);
